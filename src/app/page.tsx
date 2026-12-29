@@ -3,10 +3,10 @@ import Image from "next/image";
 const categories: string[] = [
   "Breakfast",
   "Lunch",
-  "Dinner",
   "Snacks",
-  "Desserts",
+  "Dinner",
   "Drinks",
+  "Desserts",
 ];
 
 export default function Home() {
@@ -41,7 +41,7 @@ export default function Home() {
 
             <a
               href="#categories"
-              className="inline-block rounded-full bg-forest px-6 py-3 font-semibold text-white transition-colors hover:bg-rust"
+              className="inline-block rounded-full bg-forest px-6 py-3 font-semibold text-white transition duration-300 ease-in-out hover:bg-rust motion-safe:hover:-translate-y-[2px]"
             >
               Browse categories
             </a>
@@ -63,7 +63,7 @@ export default function Home() {
                   alt=""
                   width={120}
                   height={120}
-                  className="mx-auto mb-3 mix-blend-multiply"
+                  className="mx-auto mb-3 mix-blend-multiply transition-transform duration-300 ease-in-out motion-safe:hover:scale-[1.08]"
                 />
 
                 {name}
